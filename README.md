@@ -21,20 +21,7 @@ Scantrix is strictly an educational and defensive lab tool:
   - `SIMULATED` — deterministic virtual lab profile (`lab://...`)
   - `ACTUAL_LOCALHOST` — real TCP socket probe on `127.0.0.1`
 
----
 
-## Screenshots
-
-### Nmap-Inspired CLI Scan (`scantrix lab://web-server-01`)
-![Scantrix CLI Scan](docs/screenshots/cli_scan.svg)
-
-### Controlled TCP/IP Socket Lab (`scantrix --demo`)
-![Scantrix TCP Socket Demo](docs/screenshots/cli_demo.svg)
-
-### Optional Dark Cybersecurity GUI (`scantrix --gui`)
-![Scantrix GUI Dashboard](docs/screenshots/gui_dashboard.svg)
-
----
 
 ## Prerequisites
 
