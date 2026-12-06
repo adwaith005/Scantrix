@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+  <rect width="880" height="470" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+  <rect width="880" height="36" rx="12" fill="#0F172A"/>
+  <circle cx="22" cy="18" r="6" fill="#EF4444"/>
+  <circle cx="42" cy="18" r="6" fill="#F59E0B"/>
+  <circle cx="62" cy="18" r="6" fill="#22C55E"/>
+  <text x="440" y="23" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans Mono, monospace" font-size="13">scantrix — Scan. Analyze. Understand.</text>
+
+  <g font-family="DejaVu Sans Mono, monospace" font-size="13">
+    <text x="24" y="64" fill="#38BDF8">$ scantrix lab://web-server-01 -p 21,22,80,443,3306,8080 -q</text>
+    <text x="24" y="90" fill="#94A3B8">Starting Scantrix 1.0.0 at 2026-12-06 15:20:00 UTC</text>
+    <text x="24" y="112" fill="#F8FAFC">Scantrix scan report for <tspan fill="#38BDF8" font-weight="bold">lab://web-server-01</tspan> <tspan fill="#F59E0B" font-weight="bold">[SIMULATED]</tspan></text>
+    <text x="24" y="132" fill="#94A3B8">Mode: Simulated Lab (Web Server Hardening Lab) | Source: Simulated Lab Profile</text>
+
+    <rect x="24" y="148" width="832" height="198" rx="8" fill="#111A2E" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="40" y="172" fill="#38BDF8" font-weight="bold">PORT      STATE     SERVICE     RISK    SOURCE     REASON / DETAIL</text>
+    <line x1="24" y1="182" x2="856" y2="182" stroke="#1E293B"/>
+
+    <text x="40" y="204" fill="#F8FAFC">21/tcp    <tspan fill="#EF4444" font-weight="bold">closed</tspan>    ftp         None    <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] conn-refused / firewall-reset</text>
+    <text x="40" y="228" fill="#F8FAFC">22/tcp    <tspan fill="#22C55E" font-weight="bold">open</tspan>      ssh         <tspan fill="#22C55E">Low</tspan>     <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] syn-ack — OpenSSH_9.6_lab</text>
+    <text x="40" y="252" fill="#F8FAFC">80/tcp    <tspan fill="#22C55E" font-weight="bold">open</tspan>      http        <tspan fill="#F59E0B">Medium</tspan>  <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] syn-ack — nginx-lab/1.24</text>
+    <text x="40" y="276" fill="#F8FAFC">443/tcp   <tspan fill="#22C55E" font-weight="bold">open</tspan>      https       <tspan fill="#22C55E">Low</tspan>     <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] syn-ack — nginx-lab/1.24 (TLS 1.3)</text>
+    <text x="40" y="300" fill="#F8FAFC">3306/tcp  <tspan fill="#22C55E" font-weight="bold">open</tspan>      mysql       <tspan fill="#EF4444" font-weight="bold">High</tspan>    <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] syn-ack — MySQL_lab 8.0 (Exposed DB)</text>
+    <text x="40" y="324" fill="#F8FAFC">8080/tcp  <tspan fill="#EF4444" font-weight="bold">closed</tspan>    http-alt    None    <tspan fill="#F59E0B">SIMULATED</tspan>  [SIMULATED] conn-refused / firewall-reset</text>
+
+    <rect x="24" y="362" width="832" height="66" rx="8" fill="#111A2E" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="40" y="384" fill="#38BDF8" font-weight="bold">Security Recommendations</text>
+    <text x="40" y="405" fill="#F8FAFC">• High-priority review: 3306/MySQL open. Bind database to 127.0.0.1 or private VLAN + TLS.</text>
+    <text x="40" y="421" fill="#F8FAFC">• Port 80 (HTTP): Redirect HTTP traffic to HTTPS (port 443) using HSTS.</text>
+
+    <text x="24" y="452" fill="#F8FAFC" font-weight="bold">Scantrix done: <tspan font-weight="normal">6 ports checked (</tspan><tspan fill="#22C55E">4 open</tspan><tspan font-weight="normal">, </tspan><tspan fill="#EF4444">2 closed</tspan><tspan font-weight="normal">) in 0.122s | History Session #1</tspan></text>
+  </g>
+</svg>

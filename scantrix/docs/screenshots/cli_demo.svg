@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380">
+  <rect width="880" height="380" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+  <rect width="880" height="36" rx="12" fill="#0F172A"/>
+  <circle cx="22" cy="18" r="6" fill="#EF4444"/>
+  <circle cx="42" cy="18" r="6" fill="#F59E0B"/>
+  <circle cx="62" cy="18" r="6" fill="#22C55E"/>
+  <text x="440" y="23" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans Mono, monospace" font-size="13">scantrix --demo — Localhost TCP Socket Lab</text>
+
+  <g font-family="DejaVu Sans Mono, monospace" font-size="13">
+    <text x="24" y="64" fill="#38BDF8">$ scantrix --demo -q</text>
+
+    <rect x="24" y="82" width="832" height="96" rx="8" fill="#111A2E" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="40" y="106" fill="#38BDF8" font-weight="bold">CHECK               ENDPOINT          STATE    DETAILS</text>
+    <line x1="24" y1="116" x2="856" y2="116" stroke="#1E293B"/>
+    <text x="40" y="140" fill="#F8FAFC">Active Lab Server   <tspan fill="#38BDF8">127.0.0.1:41902</tspan>   <tspan fill="#22C55E" font-weight="bold">open</tspan>     Echoed 'SCANTRIX-LAB-SERVER/1.0 ACK' in 0.41 ms</text>
+    <text x="40" y="164" fill="#F8FAFC">Unbound Port Probe  <tspan fill="#38BDF8">127.0.0.1:41903</tspan>   <tspan fill="#EF4444" font-weight="bold">closed</tspan>   conn-refused (ECONNREFUSED)</text>
+
+    <rect x="24" y="196" width="832" height="158" rx="8" fill="#111A2E" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="40" y="220" fill="#38BDF8" font-weight="bold">TCP/IP Socket Lifecycle Walkthrough</text>
+    <text x="40" y="244" fill="#F8FAFC">1. Local lab server bound socket to 127.0.0.1:41902 and entered LISTEN state.</text>
+    <text x="40" y="266" fill="#F8FAFC">2. Client socket completed TCP 3-way handshake with 127.0.0.1:41902 (OPEN).</text>
+    <text x="40" y="288" fill="#F8FAFC">3. Client sent TCP payload: 'SCANTRIX_HELLO'.</text>
+    <text x="40" y="310" fill="#F8FAFC">4. Server responded over stream socket: 'SCANTRIX-LAB-SERVER/1.0 ACK -&gt; SCANTRIX_HELLO'.</text>
+    <text x="40" y="332" fill="#F8FAFC">5. Client probed unbound port 127.0.0.1:41903 -&gt; CLOSED (conn-refused (ECONNREFUSED)).</text>
+  </g>
+</svg>

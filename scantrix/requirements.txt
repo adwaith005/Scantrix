@@ -1,0 +1,7 @@
+# Runtime dependencies installed automatically via `pipx install`
+rich>=13.7.0
+customtkinter>=5.2.2
+matplotlib>=3.8.0
+
+# Development / test runner
+pytest>=8.0.0
