@@ -1,44 +1,62 @@
-<div align="center">SCANTRIX
+  ____   ____    _    _   _ _____ ____  _____  __
+ / ___| / ___|  / \  | \ | |_   _|  _ \|_ _\ \/ /
+ \___ \| |     / _ \ |  \| | | | | |_) || | \  /
+  ___) | |___ / ___ \| |\  | | | |  _ < | | /  \
+ |____/ \____/_/   \_\_| \_| |_| |_| \_\___/_/\_\
 
-Scan. Analyze. Understand.
+🔍 Scan. Analyze. Understand.
 
-A lightweight Python-based network security toolkit.
+A lightweight Python-based network security toolkit — built to teach, safe by design.
 
-"Python" (https://img.shields.io/badge/Python-3.10+-0D1117?style=for-the-badge&logo=python&logoColor=38BDF8)
-"Linux" (https://img.shields.io/badge/Linux-Supported-0D1117?style=for-the-badge&logo=linux&logoColor=38BDF8)
-"Windows" (https://img.shields.io/badge/Windows-Supported-0D1117?style=for-the-badge&logo=windows&logoColor=38BDF8)
-"License" (https://img.shields.io/badge/License-MIT-0D1117?style=for-the-badge&logoColor=38BDF8)
+Quick Start · Commands · GUI · Ethics · Testing
 
-</div>---
+🧭 Overview
 
-Overview
+Scantrix is an Nmap-inspired cybersecurity toolkit for learning networking, TCP/IP communication and port analysis in a controlled local environment.
 
-Scantrix is an Nmap-inspired cybersecurity toolkit designed for learning networking, TCP/IP communication and port analysis in a controlled local environment.
+Built with Python, it gives you a polished terminal interface and an optional dark-themed GUI, so you can see how networks behave without touching anything you don't own.
 
-Built with Python, it provides a professional terminal interface and an optional dark-themed GUI.
+✨ Features
 
-Features
+Feature
+What it does
+💻
+Interactive terminal
+A clean, professional console experience
+🧪
+Simulated analysis
+Practice network analysis with no real traffic
+🎯
+Localhost port testing
+Real socket tests, restricted to your own machine
+🔌
+TCP/IP demo
+Watch socket communication happen step by step
+📚
+Service & security guide
+Learn what common network services are and why they matter
+🗂️
+SQLite scan history
+Every scan is stored so you can look back
+📄
+CSV export
+Turn results into shareable reports
+🌑
+Dark-themed GUI
+A graphical dashboard when you want one
+🪶
+Lightweight
+Small footprint, easy to install
 
-- Interactive terminal interface
-- Simulated network analysis
-- Real localhost port testing
-- TCP/IP socket demonstration
-- Network service and security guide
-- SQLite scan history
-- CSV report export
-- Dark-themed GUI
-- Lightweight and easy to install
-
-Installation
+🚀 Quick Start
 
 Requirements: Python 3.10+, Git and pipx.
 
-Install pipx on Ubuntu/Debian if required:
-
+Need pipx? (Ubuntu / Debian)
 sudo apt install pipx
 pipx ensurepath
 
-Restart your terminal if needed.
+Restart your terminal afterwards if needed.
 
 Install Scantrix:
 
@@ -48,64 +66,63 @@ Launch:
 
 scantrix
 
-Commands
+🎮 Commands
 
-Command| Description
-"scantrix"| Interactive console
-"scantrix --help"| Available commands
-"scantrix --version"| Version information
-"scantrix --demo"| TCP/IP demonstration
-"scantrix --history"| Scan history
-"scantrix --services"| Network service guide
-"scantrix --ethics"| Ethical use policy
-"scantrix --gui"| Graphical interface
+Command
+Description
+scantrix
+Interactive console
+scantrix --help
+Available commands
+scantrix --version
+Version information
+scantrix --demo
+TCP/IP demonstration
+scantrix --history
+Scan history
+scantrix --services
+Network service guide
+scantrix --ethics
+Ethical use policy
+scantrix --gui
+Graphical interface
 
-Graphical Interface
+🖥️ Graphical Interface
 
-For Ubuntu/Debian, install Tkinter if required:
+On Ubuntu/Debian, install Tkinter first if it's missing:
 
 sudo apt install python3-tk
 
-Launch the dashboard:
+Then launch the dashboard:
 
 scantrix --gui
 
-Tech Stack
+🧰 Tech Stack
 
-"Python" (https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=38BDF8)
-"SQLite" (https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=38BDF8)
-"Rich" (https://img.shields.io/badge/Rich-0D1117?style=flat-square)
-"CustomTkinter" (https://img.shields.io/badge/CustomTkinter-0D1117?style=flat-square)
-"Matplotlib" (https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square)
+🛡️ Security & Ethics
 
-Security & Ethics
+Scantrix exists for educational and defensive cybersecurity.
 
-Scantrix is designed for educational and defensive cybersecurity purposes.
+• 🚫 External network scanning is blocked.
+• 🏠 Real socket testing is restricted to localhost.
+• 🏷️ Simulated and actual observations are clearly labeled, so you always know what's real.
 
-- External network scanning is blocked.
-- Real socket testing is restricted to localhost.
-- Simulated and actual observations are clearly distinguished.
+Run scantrix --ethics to read the full policy.
 
-Testing
+🧪 Testing
 
 python3 -m unittest discover -s tests -v
 
-Uninstall
+🧹 Uninstall
 
 pipx uninstall scantrix
 
-License
+📜 License
 
-Released under the "MIT License" (LICENSE).
+Released under the MIT License.
 
----
+SCANTRIX — Built for learning. Designed for security.
 
-<div align="center">SCANTRIX
+Developed by Adwaith
 
-Built for learning. Designed for security.
-
-Developed by "Adwaith" (https://github.com/adwaith005)
-
-⭐ Star this repository if you find it useful.
-
-</div>
+⭐ Star this repository if you find it useful!
